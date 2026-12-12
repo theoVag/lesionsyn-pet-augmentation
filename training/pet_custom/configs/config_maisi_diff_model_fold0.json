@@ -1,0 +1,75 @@
+{
+    "diffusion_unet_inference": {
+        "bottom_region_index": [
+            0,
+            0,
+            1,
+            0
+        ],
+        "case_idx": 10,
+        "dim": [
+            256,
+            256,
+            512
+        ],
+        "modality": 1,
+        "num_inference_steps": 75,
+        "random_seed": 0,
+        "spacing": [
+            2.0364,
+            2.0364,
+            3.0
+        ],
+        "top_region_index": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    "diffusion_unet_train": {
+        "align_pet": "shape",
+        "batch_size": 2,
+        "body_threshold": 0.02,
+        "cache_rate": 0.0,
+        "divisible_pad_k": 16,
+        "keep_pet": true,
+        "lambda_x0": 0.15,
+        "lambda_x0_grad": 0.02,
+        "lambda_x0_tv": 0.0,
+        "loss_weight_key": "loss_weight",
+        "lr": 1e-05,
+        "n_epochs": 200,
+        "normalize_by_weight_sum": true,
+        "normalize_in_body_mean_to_one": true,
+        "p2_gamma": 0.5,
+        "p2_k": 1.0,
+        "rflow_t_is_noise": true,
+        "suv_threshold_weights": [
+            1.2,
+            1.7,
+            2.5,
+            4.0,
+            4.0,
+            4.0,
+            4.5,
+            4.2,
+            4.2
+        ],
+        "suv_thresholds": [
+            0.6,
+            1.2,
+            1.7,
+            2.45,
+            3.0,
+            4.0,
+            6.0,
+            7.3,
+            9.8
+        ],
+        "use_p2_weighting": true,
+        "use_weighted_loss": true,
+        "weight_outside": 0.05
+    },
+    "image_key": "image"
+}

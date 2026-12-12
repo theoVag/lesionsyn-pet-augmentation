@@ -1,0 +1,110 @@
+{
+  "controlnet_infer": {
+    "autoencoder_sliding_window_infer_overlap": 0.4,
+    "autoencoder_sliding_window_infer_size": [
+      80,
+      80,
+      80
+    ],
+    "condition_bits": 8,
+    "modality": 1,
+    "num_inference_steps": 30
+  },
+  "controlnet_train": {
+    "batch_size": 1,
+    "bg_loss_weight": 1.0,
+    "bg_mean_calib_weight": 0.01,
+    "body_threshold": 0.02,
+    "cache_rate": 0.0,
+    "extra_loss_every": 10,
+    "extra_loss_max_samples": 2000,
+    "fold": 0,
+    "image_original_is_suv": true,
+    "label_loss_weights": {
+      "1": 100,
+      "2": 30
+    },
+    "lambda_preserve_bg": 0.1,
+    "lambda_x0": 0.15,
+    "lambda_x0_grad": 0.005,
+    "lambda_x0_tv": 0.01,
+    "loss_weight_key": "loss_weight",
+    "lr": 1e-05,
+    "match_diffusion_weighting": true,
+    "n_epochs": 10,
+    "normalize_by_weight_sum": true,
+    "organ_label_map": {
+      "liver": 2
+    },
+    "organ_masks_root": "./data/organ_masks_by_organ",
+    "p95_sample_n": 1000,
+    "preserve_bg_dilate": 3,
+    "preserve_use_x0": false,
+    "region_contrasive_loss_delta": 2,
+    "region_contrasive_loss_weight": 0.01,
+    "ring_inner_filter": 3,
+    "ring_outer_filter": 9,
+    "roi_dilate_filter_size": 5,
+    "roi_dilate_label_values": [
+      1
+    ],
+    "roi_labels_for_losses": [
+      1
+    ],
+    "roi_loss_fraction": 0.7,
+    "roi_moment_loss_weight": 0.03,
+    "roi_region_weights": {
+      "bg": 0.1,
+      "ring": 0.5,
+      "tumor": 2.0
+    },
+    "roi_texture_loss_weight": 0.005,
+    "roi_texture_var_kernel": 3,
+    "sample_clip_stop_fraction": 0.5,
+    "save_canonical_ras": false,
+    "save_reference": "real",
+    "suv_max": 25.0,
+    "suv_patch_decode_checkpoint": true,
+    "suv_patch_latent_margin": 4,
+    "suv_patch_loss_weight": 0.01,
+    "suv_patch_max_latent_size": 32,
+    "suv_patch_tile_latent_depth": 4,
+    "suv_threshold_weights": [
+      1.2,
+      1.7,
+      2.5,
+      4.0,
+      4.0,
+      4.0,
+      4.5,
+      4.2,
+      4.2
+    ],
+    "suv_thresholds": [
+      0.6,
+      1.2,
+      1.7,
+      2.45,
+      3.0,
+      4.0,
+      6.0,
+      7.3,
+      9.8
+    ],
+    "tbr_loss_weight": 0.02,
+    "tumor_label_value": 1,
+    "tumor_p95_label_value": 1,
+    "tumor_p95_loss_weight": 0.02,
+    "tumor_p95_quantile": 0.95,
+    "use_region_contrasive_loss": false,
+    "use_roi_moment_loss": true,
+    "use_roi_texture_loss": true,
+    "use_suv_patch_loss": true,
+    "weight_outside": 0.05,
+    "weighted_loss": 100,
+    "weighted_loss_label": [
+      1,
+      2
+    ]
+  }
+}

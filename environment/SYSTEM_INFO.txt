@@ -1,0 +1,11 @@
+Archived reference environment snapshot (2026-09-05)
+
+Python: 3.11.14
+Conda: 26.1.1
+NVIDIA driver: 580.105.08
+GPU: NVIDIA A100-SXM4-80GB
+PyTorch: 2.6.0+cu126
+MONAI: 1.5.1
+nibabel: 5.3.2
+NumPy: 2.1.2
+SciPy: 1.15.3

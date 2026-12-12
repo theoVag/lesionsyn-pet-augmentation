@@ -1,0 +1,11 @@
+{
+  "data_base_dir": "./data",
+  "embedding_base_dir": "./embeddings",
+  "existing_ckpt_filepath": "./models/diffusion_unet_pretrained.pt",
+  "json_data_list": "./data/fold0.json",
+  "model_dir": "./models_p2",
+  "model_filename": "diff_unet_miccai_pet_pret.pt",
+  "output_dir": "./predictions_p2",
+  "output_prefix": "unet_3d",
+  "trained_autoencoder_path": "../../weights/vae_pet_logscale_epoch8.pt"
+}

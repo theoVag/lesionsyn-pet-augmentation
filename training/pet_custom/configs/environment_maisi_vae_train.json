@@ -1,0 +1,4 @@
+{
+  "model_dir": "../../outputs/vae_training",
+  "tfevent_path": "../../outputs/vae_training/tfevent"
+}

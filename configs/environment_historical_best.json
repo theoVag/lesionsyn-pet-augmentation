@@ -1,0 +1,12 @@
+{
+  "data_base_dir": "/",
+  "data_base_dir_generated_masks": "",
+  "exp_name": "FOLD_0controlnet_contrastive_p2_standard_pet",
+  "json_data_list": "data/controlnet_datalist.json",
+  "model_dir": "weights",
+  "output_dir": "outputs",
+  "tfevent_path": "outputs/tfevent",
+  "trained_autoencoder_path": "weights/vae_pet_logscale_epoch8.pt",
+  "trained_controlnet_path": "weights/controlnet_pet_contrastive_best.pt",
+  "trained_diffusion_path": "weights/diffusion_unet_pet_epoch141.pt"
+}

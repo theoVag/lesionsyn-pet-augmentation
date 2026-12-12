@@ -1,0 +1,12 @@
+# Reference environment is pinned in environment/environment.yml.
+# This short list describes the core generation and NIfTI IO dependencies.
+torch==2.6.0
+monai==1.5.1
+numpy==2.1.2
+nibabel==5.3.2
+PyYAML==6.0.3
+tqdm==4.67.1
+pandas==2.3.3
+scipy==1.15.3
+scikit-image==0.25.2
+connected-components-3d==3.26.1
